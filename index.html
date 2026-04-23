@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Julker Jameeu Portfolio</title>
+  <meta name="description" content="Portfolio of S K Julker Nyne Jameeu." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: "#262626",
+            body: "#717171",
+            paper: "#fafafa",
+            line: "#d9d9d9",
+            wash: "#f6f6f6",
+          },
+          fontFamily: {
+            sans: ["DM Sans", "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    @import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap");
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "DM Sans", sans-serif;
+      background: #ffffff;
+      color: #262626;
+    }
+
+    [data-view] {
+      display: none;
+    }
+
+    body[data-route="projects"] [data-view="projects"] {
+      display: block;
+    }
+
+    body[data-route="about"] [data-view="about"] {
+      display: block;
+    }
+
+    body[data-route="projects"] [data-nav="projects"],
+    body[data-route="about"] [data-nav="about"] {
+      border-bottom-color: #262626;
+    }
+
+    details[open] .accordion-icon-plus {
+      display: none;
+    }
+
+    details:not([open]) .accordion-icon-minus {
+      display: none;
+    }
+  </style>
+</head>
+<body data-route="projects" class="antialiased">
+  <header class="fixed inset-x-0 top-0 z-50 flex justify-center px-4 pt-10">
+    <nav class="hidden rounded-[100px] border border-dashed border-line bg-paper px-[20px] py-[6px] md:flex">
+      <div class="flex items-center justify-center gap-[16px] text-[14px] font-medium text-ink">
+        <a data-nav="projects" href="#projects" class="border-b border-transparent px-[6px] pb-[4px]">Projects</a>
+        <a data-nav="about" href="#about" class="border-b border-transparent px-[6px] pb-[4px]">About</a>
+        <a href="mailto:jameenyne@gmail.com" class="rounded-[12px] bg-ink px-[16px] py-[14px] text-[14px] font-bold leading-none text-white">
+          Contact
+        </a>
+      </div>
+    </nav>
+    <nav class="flex rounded-[100px] border border-dashed border-line bg-paper px-[20px] py-[6px] md:hidden">
+      <div class="flex items-center justify-center gap-[12px] text-[14px] font-medium text-ink">
+        <a data-nav="projects" href="#projects" class="border-b border-transparent px-[6px] pb-[4px]">Projects</a>
+        <a data-nav="about" href="#about" class="border-b border-transparent px-[6px] pb-[4px]">About</a>
+        <a href="mailto:jameenyne@gmail.com" class="rounded-[12px] bg-ink px-[16px] py-[14px] text-[14px] font-bold leading-none text-white">
+          Contact
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section data-view="projects" class="min-h-screen">
+      <div class="mx-auto max-w-[1000px] px-6 pb-24 pt-[150px] md:px-0 md:pt-[156px]">
+        <section class="flex flex-col items-center">
+          <div class="h-[132px] w-[132px] overflow-hidden rounded-full border border-[#ececec] bg-[#4d4d4b]">
+            <img
+              src="./131_TUM_Arcisstra%C3%9Fe_CareerDays_24012024.jpg"
+              alt="Portrait of Julker Jameeu"
+              class="h-[165px] w-full object-contain"
+            />
+          </div>
+
+          <h1 class="mt-[28px] max-w-[880px] text-center text-[38px] font-medium leading-[1.1] tracking-[-0.055em] text-black md:text-[52px]">
+            Engineering graduate focusing on RF technologies and Wireless Systems
+          </h1>
+
+          <div class="mt-[20px] max-w-[780px] space-y-[19px] mx-auto text-center text-[16px] leading-[1.5] text-body md:text-[18px]">
+            <p>
+              Communication Engineering graduate from the Technical University of Munich.
+            </p>
+            <p>
+              Experience at Rohde &amp; Schwarz includes work on non-signaling wireless testing and automation of measurement workflows.
+            </p>
+            <p>
+              Interested in exploring how machine learning can complement wireless systems, from theoretical foundations to practical implementations.
+            </p>
+          </div>
+
+          <div class="mt-[25px] flex flex-col gap-[14px] sm:flex-row">
+            <a href="https://linkedin.com/in/jameenyne/" target="_blank" rel="noopener" class="rounded-[12px] bg-ink px-[16px] py-[13px] text-[15px] font-bold leading-none text-white">
+              LinkedIn
+            </a>
+            <a href="./CV_Jameeu.pdf" target="_blank" rel="noopener" class="rounded-[12px] bg-ink px-[16px] py-[13px] text-[15px] font-bold leading-none text-white">
+              Resume
+            </a>
+          </div>
+
+          <h2 class="mt-[40px] text-center text-[33px] font-medium leading-[1.06] tracking-[-0.045em] text-black md:text-[40px]">
+            Click project photos below to learn more!
+          </h2>
+        </section>
+
+        <section class="mt-[80px] grid grid-cols-1 gap-x-[40px] gap-y-[40px] md:grid-cols-2">
+          <a href="./projects/thesis.html" class="block">
+            <div class="overflow-hidden rounded-[10px] bg-paper">
+              <img src="./thumbs/thesis.png" alt="Master thesis composite thumbnail" class="h-full w-full object-contain scale-[1.09]" />
+            </div>
+            <div class="mt-[18px] flex items-start justify-between gap-5">
+              <h3 class="max-w-[330px] text-[22px] font-medium leading-[1.04] tracking-[-0.04em] text-black md:text-[25px]">
+                A Calibration Technique for Electric and Magnetic Field Sensing Probes
+              </h3>
+              <p class="pt-[3px] text-[20px] font-medium leading-none tracking-[-0.03em] text-black">2025</p>
+            </div>
+          </a>
+
+          <a href="./projects/internship-report.html" class="block">
+            <div class="overflow-hidden rounded-[10px] bg-paper">
+              <img src="./thumbs/internship.png" alt="Internship report composite thumbnail" class="h-full w-full object-contain scale-[1.09]" />
+            </div>
+            <div class="mt-[18px] flex items-start justify-between gap-5">
+              <h3 class="max-w-[330px] text-[22px] font-medium leading-[1.04] tracking-[-0.04em] text-black md:text-[25px]">
+                Comparative Analysis of Testing UWB Technology in Diverse Mediums
+              </h3>
+              <p class="pt-[3px] text-[20px] font-medium leading-none tracking-[-0.03em] text-black">2024</p>
+            </div>
+          </a>
+
+          <a href="./projects/mini-anechoic-chamber.html" class="block">
+            <div class="overflow-hidden rounded-[10px] bg-paper">
+              <img src="./thumbs/publication.png" alt="Publication composite thumbnail" class="h-full w-full object-contain" />
+            </div>
+            <div class="mt-[18px] flex items-start justify-between gap-5">
+              <h3 class="max-w-[330px] text-[22px] font-medium leading-[1.04] tracking-[-0.04em] text-black md:text-[25px]">
+                Mini Economical Anechoic Chamber
+              </h3>
+              <p class="pt-[3px] text-[20px] font-medium leading-none tracking-[-0.03em] text-black">2020</p>
+            </div>
+          </a>
+
+          <!--
+          <a href="./projects/antenna-design.html" class="block">
+            <div class="flex h-[294px] items-center justify-center rounded-[10px] border border-dashed border-line bg-wash px-10 text-center">
+              <div>
+                <h3 class="mt-4 text-[28px] font-medium leading-[1.04] tracking-[-0.04em] text-black">Antenna Design and Analysis</h3>
+              </div>
+            </div>
+            <div class="mt-[18px] flex items-start justify-between gap-5">
+              <h3 class="max-w-[330px] text-[22px] font-medium leading-[1.04] tracking-[-0.04em] text-black md:text-[25px]">
+                Antenna Design and Analysis
+              </h3>
+              <p class="pt-[3px] text-[20px] font-medium leading-none tracking-[-0.03em] text-black">2022</p>
+            </div>
+          </a>
+
+          <a href="./projects/microstrip-filter.html" class="block">
+            <div class="flex h-[294px] items-center justify-center rounded-[10px] border border-dashed border-line bg-wash px-10 text-center">
+              <div>
+                <h3 class="mt-4 text-[28px] font-medium leading-[1.04] tracking-[-0.04em] text-black">Microstrip Low-Pass Filter Design</h3>
+              </div>
+            </div>
+            <div class="mt-[18px] flex items-start justify-between gap-5">
+              <h3 class="max-w-[330px] text-[22px] font-medium leading-[1.04] tracking-[-0.04em] text-black md:text-[25px]">
+                Microstrip Low-Pass Filter Design
+              </h3>
+              <p class="pt-[3px] text-[20px] font-medium leading-none tracking-[-0.03em] text-black">2021</p>
+            </div>
+          </a>
+          -->
+        </section>
+
+        <footer class="mt-[116px] flex flex-col items-center gap-4 pb-4 text-[15px] leading-none text-body md:flex-row md:justify-between">
+          <p>&copy; Julker Jameeu - 2026</p>
+          <div class="flex items-center gap-12 text-black">
+            <a href="#projects">Projects</a>
+            <a href="#about">About</a>
+          </div>
+        </footer>
+      </div>
+    </section>
+
+    <section data-view="about" class="min-h-screen">
+      <div class="mx-auto max-w-[1000px] px-6 pt-[160px] md:px-0 md:pt-[170px]">
+        <section class="flex flex-col items-center">
+          <div class="h-[250px] w-[250px] overflow-hidden rounded-full border border-[#ededed] bg-[#50504e]">
+            <img
+              src="./131_TUM_Arcisstra%C3%9Fe_CareerDays_24012024.jpg"
+              alt="Portrait of Julker Jameeu"
+              class="h-[300px] w-full object-contain"
+            />
+          </div>
+
+          <h1 class="mt-[30px] text-center text-[44px] font-medium leading-[0.98] tracking-[-0.05em] text-black md:text-[58px]">
+            S K Julker Nyne Jameeu
+          </h1>
+
+          <div class="mt-[15px] max-w-[690px] space-y-[22px] text-center text-[17px] leading-[1.42] text-body md:text-[18px]">
+            <p>
+              My career goal and passion are to positively contribute to the lives of others using my background in electrical engineering and telecommunications.
+            </p>
+          </div>
+
+          <div class="mt-[25px] flex flex-col gap-[14px] sm:flex-row">
+            <a href="https://linkedin.com/in/jameenyne/" target="_blank" rel="noopener" class="rounded-[12px] bg-ink px-[16px] py-[13px] text-[15px] font-bold leading-none text-white">
+              LinkedIn
+            </a>
+            <a href="./CV_Jameeu.pdf" target="_blank" rel="noopener" class="rounded-[12px] bg-ink px-[16px] py-[13px] text-[15px] font-bold leading-none text-white">
+              Resume
+            </a>
+          </div>
+        </section>
+
+        <section class="mt-[50px] flex flex-col items-center">
+          <h2 class="text-center text-[40px] font-medium leading-[0.98] tracking-[-0.05em] text-black md:text-[50px]">Resume</h2>
+          <a href="https://drive.google.com/file/d/1L71lHddxrRdIV2tmSeBbpNHx7sxCtuXN/view?usp=sharing" target="_blank" rel="noopener" class="mt-[24px] rounded-[100px] bg-ink px-[30px] py-[10px] text-[15px] font-bold leading-none text-white">
+            Click to Download
+          </a>
+          <a href="https://drive.google.com/file/d/1L71lHddxrRdIV2tmSeBbpNHx7sxCtuXN/view?usp=sharing" target="_blank" rel="noopener" class="mt-[0px] block w-full max-w-[920px] overflow-hidden rounded-[10px]">
+            <img src="./thumbs/cv.png" alt="CV preview" class="w-full" />
+          </a>
+        </section>
+      </div>
+
+      <section class="mt-[20px] bg-wash py-[92px]">
+        <div class="mx-auto max-w-[502px] px-6 md:px-0">
+          <h2 class="text-center text-[40px] font-medium leading-[0.98] tracking-[-0.05em] text-black md:text-[50px]">Experience</h2>
+          <div class="mt-[34px] space-y-5">
+            <details class="group rounded-[10px] border border-dashed border-line bg-white px-[22px] py-[20px]">
+              <summary class="flex cursor-pointer list-none items-start justify-between gap-4">
+                <div>
+                  <h3 class="text-[22px] font-medium leading-[1.05] tracking-[-0.04em] text-black">Rohde &amp; Schwarz GmbH &amp; Co. KG</h3>
+                  <p class="mt-[8px] text-[15px] leading-[1.45] text-body">Working Student in Application Support</p>
+                  <p class="mt-[18px] text-[15px] leading-none text-black">Apr 2024 - Sep 2025</p>
+                </div>
+                <div class="mt-1 flex h-8 w-8 items-center justify-center rounded-full bg-paper text-ink">
+                  <span class="accordion-icon-plus text-[20px] leading-none">+</span>
+                  <span class="accordion-icon-minus text-[20px] leading-none">-</span>
+                </div>
+              </summary>
+              <div class="pt-[18px] text-[15px] leading-[1.5] text-body">
+                <ul class="space-y-2 list-disc pl-5">
+                  <li>Supported the RF application team in UWB, Bluetooth, and Wi-Fi (IEEE 802.11 b/n) testing and measurement to ensure compliance with product requirements</li>
+                  <li>Performed hands-on testing and validation of RF measurement instruments under development</li>
+                  <li>Assisted in enhancing test system efficiency through Python scripting for workflow automation</li>
+                  <li>Contributed to software testing and troubleshooting for RF measurement tools using basic programming knowledge and Git version control</li>
+                </ul>
+              </div>
+            </details>
+
+            <details class="group rounded-[10px] border border-dashed border-line bg-white px-[22px] py-[20px]">
+              <summary class="flex cursor-pointer list-none items-start justify-between gap-4">
+                <div>
+                  <h3 class="text-[22px] font-medium leading-[1.05] tracking-[-0.04em] text-black">Rohde &amp; Schwarz GmbH &amp; Co. KG</h3>
+                  <p class="mt-[8px] text-[15px] leading-[1.45] text-body">Research Internship</p>
+                  <p class="mt-[18px] text-[15px] leading-none text-black">Oct 2023 - Feb 2024</p>
+                </div>
+                <div class="mt-1 flex h-8 w-8 items-center justify-center rounded-full bg-paper text-ink">
+                  <span class="accordion-icon-plus text-[20px] leading-none">+</span>
+                  <span class="accordion-icon-minus text-[20px] leading-none">-</span>
+                </div>
+              </summary>
+              <div class="pt-[18px] text-[15px] leading-[1.5] text-body">
+                <ul class="space-y-2 list-disc pl-5">
+                  <li>Investigated different UWB measurement techniques and their requirements</li>
+                  <li>Calibrated test systems and devices to obtain system and equipment losses</li>
+                  <li>Implemented and performed over-the-air measurements in the CATR chamber</li>
+                  <li>Ran regression tests and compiled standard deviation metrics to compare test reproducibility</li>
+                </ul>
+              </div>
+            </details>
+
+            <details class="group rounded-[10px] border border-dashed border-line bg-white px-[22px] py-[20px]">
+              <summary class="flex cursor-pointer list-none items-start justify-between gap-4">
+                <div>
+                  <h3 class="text-[22px] font-medium leading-[1.05] tracking-[-0.04em] text-black">Faculty of Engineering, AIUB</h3>
+                  <p class="mt-[8px] text-[15px] leading-[1.45] text-body">Teaching Assistant - Analog Electronics</p>
+                  <p class="mt-[18px] text-[15px] leading-none text-black">Jan 2018 - May 2019</p>
+                </div>
+                <div class="mt-1 flex h-8 w-8 items-center justify-center rounded-full bg-paper text-ink">
+                  <span class="accordion-icon-plus text-[20px] leading-none">+</span>
+                  <span class="accordion-icon-minus text-[20px] leading-none">-</span>
+                </div>
+              </summary>
+              <div class="pt-[18px] text-[15px] leading-[1.5] text-body">
+                <ul class="space-y-2 list-disc pl-5">
+                  <li>Supported labs and grading for more than 90 students</li>
+                  <li>Helped reinforce measurement fundamentals and circuit analysis concepts</li>
+                  <li>Worked closely with faculty to maintain smooth lab instruction and evaluation</li>
+                </ul>
+              </div>
+            </details>
+          </div>
+
+          <h2 class="mt-[76px] text-center text-[40px] font-medium leading-[0.98] tracking-[-0.05em] text-black md:text-[50px]">Projects</h2>
+          <div class="mt-[34px] space-y-5">
+            <a href="./projects/thesis.html" class="block rounded-[10px] border border-dashed border-line bg-white px-[22px] py-[20px] transition-colors hover:bg-paper">
+              <h3 class="text-[22px] font-medium leading-[1.05] tracking-[-0.04em] text-black">Master&apos;s Thesis</h3>
+              <p class="mt-[8px] text-[15px] leading-[1.45] text-body">A calibration framework for electric and magnetic near-field sensing probes.</p>
+              <p class="mt-[18px] text-[15px] leading-none text-black">Apr 2025</p>
+            </a>
+
+            <a href="./projects/internship-report.html" class="block rounded-[10px] border border-dashed border-line bg-white px-[22px] py-[20px] transition-colors hover:bg-paper">
+              <h3 class="text-[22px] font-medium leading-[1.05] tracking-[-0.04em] text-black">Research Internship</h3>
+              <p class="mt-[8px] text-[15px] leading-[1.45] text-body">A comparative analysis of testing UWB technology in conducted and over-the-air environments.</p>
+              <p class="mt-[18px] text-[15px] leading-none text-black">Feb 2024</p>
+            </a>
+
+            <a href="./projects/antenna-design.html" class="block rounded-[10px] border border-dashed border-line bg-white px-[22px] py-[20px] transition-colors hover:bg-paper">
+              <h3 class="text-[22px] font-medium leading-[1.05] tracking-[-0.04em] text-black">Antenna Design and Analysis</h3>
+              <p class="mt-[8px] text-[15px] leading-[1.45] text-body">Designed and simulated ISM band antennas and tuned their RF performance.</p>
+              <p class="mt-[18px] text-[15px] leading-none text-black">Apr 2022</p>
+            </a>
+
+            <a href="./projects/microstrip-filter.html" class="block rounded-[10px] border border-dashed border-line bg-white px-[22px] py-[20px] transition-colors hover:bg-paper">
+              <h3 class="text-[22px] font-medium leading-[1.05] tracking-[-0.04em] text-black">Microstrip Low-Pass Filter Design</h3>
+              <p class="mt-[8px] text-[15px] leading-[1.45] text-body">Designed, fabricated, and measured a 7.5 GHz microstrip low-pass filter.</p>
+              <p class="mt-[18px] text-[15px] leading-none text-black">Oct 2021</p>
+            </a>
+
+            <a href="./projects/mini-anechoic-chamber.html" class="block rounded-[10px] border border-dashed border-line bg-white px-[22px] py-[20px] transition-colors hover:bg-paper">
+              <h3 class="text-[22px] font-medium leading-[1.05] tracking-[-0.04em] text-black">Mini Economical Anechoic Chamber</h3>
+              <p class="mt-[8px] text-[15px] leading-[1.45] text-body">Designed and validated a low-cost RF anechoic chamber prototype.</p>
+              <p class="mt-[18px] text-[15px] leading-none text-black">May 2019</p>
+            </a>
+          </div>
+
+          <h2 class="mt-[76px] text-center text-[40px] font-medium leading-[0.98] tracking-[-0.05em] text-black md:text-[50px]">Honours and Awards</h2>
+          <div class="mt-[34px] space-y-5">
+            <article class="rounded-[10px] border border-dashed border-line bg-white px-[22px] py-[20px]">
+              <h3 class="text-[22px] font-medium leading-[1.05] tracking-[-0.04em] text-black">Magna Cum Laude</h3>
+              <p class="mt-[8px] text-[15px] leading-[1.45] text-body">Awarded by American International University-Bangladesh during graduation for academic excellence.</p>
+              <p class="mt-[18px] text-[15px] leading-none text-black">Jan 2020</p>
+            </article>
+
+            <article class="rounded-[10px] border border-dashed border-line bg-white px-[22px] py-[20px]">
+              <h3 class="text-[22px] font-medium leading-[1.05] tracking-[-0.04em] text-black">Dean&apos;s List Honours</h3>
+              <p class="mt-[8px] text-[15px] leading-[1.45] text-body">Recognized in multiple semesters for strong academic performance at AIUB.</p>
+              <p class="mt-[18px] text-[15px] leading-none text-black">Jan 2016 - Aug 2018</p>
+            </article>
+          </div>
+
+          <h2 class="mt-[76px] text-center text-[34px] font-medium leading-[0.98] tracking-[-0.05em] text-black md:whitespace-nowrap md:text-[40px]">Licenses and Certifications</h2>
+          <div class="mt-[34px]">
+            <article class="mx-auto max-w-[420px] text-center">
+              <h3 class="text-[28px] font-medium leading-[1.04] tracking-[-0.045em] text-black">
+                Programming for Everybody (Getting Started with Python)
+              </h3>
+              <p class="mt-[10px] text-[18px] leading-[1.35] text-body">Coursera</p>
+              <p class="mt-[6px] text-[18px] leading-[1.45] text-body">
+                Issued Aug 2021 | Credential ID BEERHSLPTMB9
+              </p>
+              <div class="mt-[20px] flex justify-center">
+                <a href="https://drive.google.com/file/d/1UxY_Px4yfgbvorsbJ92QoYsiiZ6US5nb/view?usp=sharing" target="_blank" rel="noopener" class="inline-flex rounded-[12px] bg-ink px-[18px] py-[13px] text-[15px] font-bold leading-none text-white">
+                  View Certificate PDF
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <footer class="mx-auto flex max-w-[1000px] flex-col items-center gap-4 px-6 py-10 text-[15px] leading-none text-body md:flex-row md:justify-between md:px-0">
+        <p>&copy; Julker Jameeu - 2026</p>
+        <div class="flex items-center gap-12 text-black">
+          <a href="#projects">Projects</a>
+          <a href="#about">About</a>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <script>
+    const syncRoute = () => {
+      const hash = window.location.hash === "#about" ? "about" : "projects";
+      document.body.dataset.route = hash;
+    };
+
+    window.addEventListener("hashchange", syncRoute);
+    syncRoute();
+  </script>
+</body>
+</html>
